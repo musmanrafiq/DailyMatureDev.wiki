@@ -1,0 +1,1 @@
+- Release first version with working functionality. ( in progress )
